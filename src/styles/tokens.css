@@ -1,0 +1,72 @@
+/* ENYSI DIGITAL — design tokens */
+:root {
+  /* brand palette */
+  --c-black: #050707;
+  --c-green: #07120f;
+  --c-lime: #c6ff00;
+  --c-white: #f2f2ea;
+
+  /* liquid chrome scale */
+  --c-chrome-50: #f4f6f6;
+  --c-chrome-200: #cfd4d5;
+  --c-chrome-400: #959c9d;
+  --c-chrome-600: #5b6263;
+  --c-chrome-800: #242929;
+
+  --c-text: var(--c-white);
+  --c-text-dim: rgba(242, 242, 234, 0.62);
+  --c-text-mute: rgba(242, 242, 234, 0.38);
+  --c-line: rgba(207, 212, 213, 0.14);
+  --c-line-strong: rgba(207, 212, 213, 0.3);
+  --c-lime-glow: rgba(198, 255, 0, 0.35);
+  --c-surface: rgba(7, 18, 15, 0.72);
+
+  --grad-chrome: linear-gradient(
+    176deg,
+    #ffffff 0%,
+    #dfe3e3 26%,
+    #8a9192 47%,
+    #2f3435 52%,
+    #b9bfc0 64%,
+    #f4f6f6 82%,
+    #9aa1a2 100%
+  );
+
+  /* typography */
+  --font-display: var(--font-unbounded), 'Helvetica Neue', Arial, sans-serif;
+  --font-body: var(--font-manrope), 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, Menlo, monospace;
+
+  --fs-hero: clamp(2.1rem, 6.4vw, 7.2rem);
+  --fs-h2: clamp(2rem, 5.2vw, 4.6rem);
+  --fs-h3: clamp(1.15rem, 1.8vw, 1.6rem);
+  --fs-body: clamp(0.98rem, 1.05vw, 1.08rem);
+  --fs-small: 0.8125rem;
+  --fs-micro: 0.6875rem;
+
+  --track-wide: 0.18em;
+  --track-xwide: 0.32em;
+
+  /* layout */
+  --pad: clamp(20px, 4.2vw, 72px);
+  --nav-h: 76px;
+  --radius: 2px;
+
+  /* motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur: 0.6s;
+
+  /* layers */
+  --z-scene: 0;
+  --z-content: 10;
+  --z-panel: 40;
+  --z-nav: 50;
+  --z-intro: 100;
+}
+
+@media (max-width: 767px) {
+  :root {
+    --nav-h: 64px;
+  }
+}

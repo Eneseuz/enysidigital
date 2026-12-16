@@ -1,0 +1,203 @@
+import type { Dictionary } from '../types';
+
+const en: Dictionary = {
+  meta: {
+    title: 'ENYSI DIGITAL — Your Digital Solution Partner',
+    description:
+      'ENYSI DIGITAL is a creative technology studio delivering social media management, explorable 3D websites, software development, e-commerce and SEO solutions.',
+  },
+  intro: { status: 'LESS, BUT ENYSI' },
+  nav: {
+    services: 'SERVICES',
+    projects: 'PROJECTS',
+    about: 'ABOUT',
+    contact: 'CONTACT',
+    menu: 'MENU',
+    close: 'CLOSE',
+    switchTo: 'TR',
+  },
+  hero: {
+    eyebrow: 'YOUR DIGITAL SOLUTION PARTNER',
+    lines: ['CREATIVE', 'TECHNOLOGY', 'STUDIO.'],
+    sub: 'We design the digital experiences of tomorrow for your brand.',
+    cta: 'EXPLORE SERVICES',
+    scroll: 'SCROLL',
+    coords: '41.01° N / 28.98° E — ISTANBUL',
+  },
+  services: {
+    eyebrow: '05 CONNECTIONS',
+    title: 'Service Network',
+    hintPointer: 'Drag to rotate the globe, click a connection to explore.',
+    hintTouch: 'Swipe sideways to rotate, tap a connection to explore.',
+    close: 'CLOSE',
+    start: 'START A PROJECT WITH THIS SERVICE',
+    panelLabel: 'Service detail',
+    items: {
+      social: {
+        code: 'SOCIAL MEDIA',
+        title: 'Social Media Management',
+        description:
+          'We strengthen the digital identity of brands, produce creative content and manage their social media operations.',
+        listLabel: 'Scope',
+        list: [
+          'Content production',
+          'Social media management',
+          'Creative design',
+          'Digital campaigns',
+          'Professional product & menu photography',
+        ],
+        details: [
+          'We plan and produce posts, reels and stories in your brand’s own voice.',
+          'We run your accounts with a posting calendar, community engagement and monthly reports.',
+          'We create visuals, templates and campaign designs that stay true to your brand identity.',
+          'We build ad campaigns that reach your target audience and track how they perform.',
+          'We photograph your products and menu with professional lighting and styling, ready to sell.',
+        ],
+      },
+      experience3d: {
+        code: '3D DIGITAL EXPERIENCE',
+        title: 'Explorable 3D Websites',
+        description:
+          'We take brands beyond standard websites and give their visitors explorable, three-dimensional digital experiences.',
+        listLabel: 'Sectors',
+        list: [
+          'Architectural Projects',
+          'E-commerce',
+          'Food & Beverage',
+          'Hotel & Tourism',
+          'Industrial Showcase',
+          'Showroom & Product Experience',
+        ],
+        details: [
+          'We turn projects that are not built yet into 3D experiences visitors can walk through in the browser.',
+          'We bring your products to your online store with 360° views and interactive 3D presentations.',
+          'We turn your venue and menu into a digital experience guests can explore before they visit.',
+          'We let guests experience rooms, facilities and destinations in advance with explorable 3D tours.',
+          'We make machinery, production lines and technical products easy to understand with interactive 3D models.',
+          'We build a digital twin of your physical showroom so your products are on display at any time.',
+        ],
+      },
+      software: {
+        code: 'SOFTWARE DEVELOPMENT',
+        title: 'Software Development',
+        description:
+          'We build digital systems, software and smart solutions tailored to the needs of each business.',
+        listLabel: 'Scope',
+        list: [
+          'Custom software development',
+          'Web applications',
+          'Business management systems',
+          'Digital automation solutions',
+        ],
+        details: [
+          'We build software designed from scratch around how your business works.',
+          'We build fast, secure and scalable web applications that work on any device.',
+          'We build systems that bring stock, orders, staff and customers together in one dashboard.',
+          'We automate repetitive manual work so your team gets its time back.',
+        ],
+      },
+      ecommerce: {
+        code: 'E-COMMERCE SOLUTIONS',
+        title: 'E-Commerce Solutions',
+        description:
+          'We set up the digital sales infrastructure of brands, improve their online commerce processes and support their growth.',
+        listLabel: 'Scope',
+        list: ['E-commerce infrastructure', 'Online store design', 'Sales systems', 'Payment & order processes'],
+        details: [
+          'We set up secure sales infrastructure sized for your business and ready to grow.',
+          'We design store interfaces that reflect your brand and make buying easy.',
+          'We let you manage products, stock, campaigns and customers from one place.',
+          'We set up secure payment, shipping and order tracking integrations end to end.',
+        ],
+      },
+      seo: {
+        code: 'SEO & DIGITAL VISIBILITY',
+        title: 'Digital Visibility',
+        description:
+          'We help brands get discovered more easily in the digital world and reach the right audience.',
+        listLabel: 'Scope',
+        list: ['SEO optimization', 'Search engine visibility', 'Technical SEO', 'Digital discoverability'],
+        details: [
+          'We structure your site’s content and architecture to rank higher in search results.',
+          'We build content and strategy that raise your visibility for your target keywords.',
+          'We tune site speed, indexing and structured data so search engines can read your site properly.',
+          'We make sure your brand appears correctly and consistently on Google Maps, business profiles and directories.',
+        ],
+      },
+    },
+  },
+  projects: {
+    eyebrow: 'SELECTED WORK',
+    title: 'Projects',
+    note: 'A selection of projects where we partner with brands on their journey in the digital world.',
+    soon: 'COMING SOON',
+    featured: {
+      label: 'REFERENCE PROJECT',
+      client: 'BKR Accessories & Window Film & Polish, Wax',
+      sector: 'Automotive Care & Accessories',
+      summary: 'We handle BKR’s social media and everything the brand needs in digital, end to end.',
+      servicesLabel: 'Services provided',
+      services: ['Social Media Management', 'Content & Video Production', 'Everything Digital'],
+      soundOn: 'SOUND ON',
+      soundOff: 'SOUND OFF',
+      play: 'PLAY',
+      pause: 'PAUSE',
+    },
+    twin: {
+      label: 'REFERENCE PROJECT',
+      client: 'Turan Chef',
+      sector: 'Restaurant · Gaziantep',
+      summary:
+        'For Turan Chef we brought to life the social media, the website and an explorable 3D digital twin guests can walk through in their browser.',
+      servicesLabel: 'Services provided',
+      services: ['Social Media Management', 'Website', 'Explorable 3D Digital Twin'],
+      explore: 'EXPLORE THE 3D RESTAURANT',
+      viewerTitle: 'TURAN CHEF · 3D DIGITAL TWIN',
+      newTab: 'OPEN IN NEW TAB',
+      close: 'CLOSE',
+      loading: 'Loading the 3D restaurant',
+      instagram: '@turanchefgaziantep',
+    },
+    slots: [
+      { sector: 'E-commerce', label: 'Digital Store' },
+      { sector: 'Hotel & Tourism', label: 'Discovery Experience' },
+    ],
+  },
+  about: {
+    eyebrow: 'ABOUT',
+    title: 'Where creativity, software and technology meet.',
+    body:
+      'ENYSI DIGITAL is a creative technology studio that makes brands not only visible but experienceable in the digital world. We bring design, software and three-dimensional experiences together in a single production line, and treat every project as a new connection point in the brand’s digital universe.',
+    principles: [
+      { title: 'Creative Technology', text: 'We turn ideas into working, explorable digital experiences.' },
+      { title: 'Software Engineering', text: 'Behind every visual we build scalable, robust systems.' },
+      { title: 'Digital Transformation', text: 'We redesign business processes for the digital age and get them ready to grow.' },
+    ],
+  },
+  contact: {
+    eyebrow: 'CONTACT',
+    title: 'Let’s Build Something Digital.',
+    sub: 'For those who dare to differ. Why not?',
+    name: 'Full name',
+    company: 'Company (optional)',
+    service: 'Service of interest',
+    servicePlaceholder: 'Select a service',
+    message: 'Your message',
+    submit: 'SEND VIA WHATSAPP',
+    note: 'When you press send, your message opens ready to go in WhatsApp.',
+    direct: 'Reach us directly',
+    whatsapp: 'WhatsApp',
+    email: 'Email',
+    social: 'Social',
+    required: 'Please fill in this field.',
+    waGreeting: 'Hello ENYSI DIGITAL,',
+    waName: 'Name',
+    waCompany: 'Company',
+    waService: 'Service',
+    waMessage: 'Message',
+  },
+  footer: { rights: 'All rights reserved.', top: 'TOP' },
+  fallback: 'Your browser does not support the 3D globe experience. You can explore our services below.',
+};
+
+export default en;

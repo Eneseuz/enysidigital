@@ -1,0 +1,36 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--c-white);
+}
+
+.mark {
+  width: 30px;
+  height: 30px;
+  flex: none;
+}
+
+.word {
+  display: inline-flex;
+  gap: 0.5em;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 0.82rem;
+  letter-spacing: 0.26em;
+  line-height: 1;
+}
+
+.enysi {
+  color: var(--c-white);
+}
+
+.digital {
+  color: var(--c-lime);
+}
+
+@media (max-width: 420px) {
+  .logo[data-compact] .word {
+    font-size: 0.72rem;
+  }
+}

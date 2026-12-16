@@ -1,0 +1,112 @@
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-intro);
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 22px;
+  background: var(--c-black);
+  transition:
+    opacity 1.1s var(--ease-in-out) 0.25s,
+    visibility 0s linear 1.4s;
+  /* safety net without JS */
+  animation: introAutoHide 0.8s var(--ease-in-out) 6s forwards;
+}
+
+.done {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.mark {
+  display: flex;
+  gap: 0.55em;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(1rem, 2vw, 1.35rem);
+  letter-spacing: var(--track-xwide);
+}
+
+.enysi {
+  color: var(--c-white);
+}
+
+.digital {
+  color: var(--c-lime);
+}
+
+.bar {
+  position: relative;
+  width: min(260px, 60vw);
+  height: 34px;
+  display: flex;
+  align-items: center;
+}
+
+.line {
+  position: relative;
+  width: 100%;
+  height: 1px;
+  overflow: hidden;
+  background: var(--c-line);
+}
+
+.tip {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  translate: -50% -50%;
+  border-radius: 50%;
+  box-shadow: 0 0 18px rgba(198, 255, 0, 0.18);
+  animation: introTip 2.6s var(--ease-out) forwards;
+}
+
+.done .tip {
+  animation-duration: 0.5s;
+}
+
+.fill {
+  position: absolute;
+  inset: 0;
+  background: var(--c-lime);
+  transform-origin: left;
+  animation: introFill 2.6s var(--ease-out) forwards;
+}
+
+.done .fill {
+  animation-duration: 0.5s;
+}
+
+.status {
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro);
+  letter-spacing: var(--track-wide);
+  color: var(--c-text-mute);
+}
+
+@keyframes introFill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes introTip {
+  from {
+    left: 0%;
+  }
+  to {
+    left: 100%;
+  }
+}
+
+@keyframes introAutoHide {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
